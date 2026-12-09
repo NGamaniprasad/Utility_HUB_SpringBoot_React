@@ -1,7 +1,6 @@
 # UtilityHub
 
 UtilityHub is a full-stack web application that provides useful online utility tools through a simple, user-friendly dashboard.
-
 The project includes:
 
 * User registration and login
